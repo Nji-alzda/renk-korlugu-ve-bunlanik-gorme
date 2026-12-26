@@ -1,5 +1,7 @@
 # Renk Körlüğü ve Bulanık Görme
 
+## Canlı Site (Live URL):** https://nji-alzda.github.io/renk-korlugu-ve-bunlanik-gorme/
+
 ## Projenin Amacı
 Renk körlüğü ve bulanık görme konusunda farkındalık oluşturmak ve kullanıcıların bu durumları basit testler ve görsellerle tanımasını sağlamak.
 
@@ -22,8 +24,6 @@ Renk körlüğü ve bulanık görme konusunda farkındalık oluşturmak ve kulla
 2. "Teste Başla" butonuyla renk testini çöz.
 3. Kaydırıcıyı hareket ettirerek bulanık görmeyi dene.
 4. Görüşünü formdan gönder.
-
-- **Canlı Site (Live URL):** https://nji-alzda.github.io/renk-korlugu-ve-bunlanik-gorme/
   
 ## Uyarı
 Bu sitedeki testler tıbbi tanı yerine geçmez. Görme sorunun varsa göz doktoruna başvur.
